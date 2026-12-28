@@ -3,6 +3,8 @@ We replicate results of the Vogels-Sprekeler Inhibitory learning rule that allow
 
 get started:
 
-git clone git@github.com:ORG/group-simulations.git
+git clone git@github.com:ORG/MNSCP27_NetworkBalance.git
+
 cd group-simulations
+
 bash scripts/setup.sh
