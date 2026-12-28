@@ -1,0 +1,9 @@
+brian2
+numpy
+scipy
+matplotlib
+jupyterlab
+nbdime
+nbstripout
+jupytext
+pytest
