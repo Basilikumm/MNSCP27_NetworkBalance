@@ -2,7 +2,7 @@
 We replicate results of Vogels and Sprekeler et al. 2010.
 The Vogels-Sprekeler Inhibitory learning rule allows an EI-network of spiking neurons to self organize to globally stable sparse firing dynamics.
 
-
+By: Hyunjoo Cho, Koelgeet Kaur, Konstantin Strauß, Raneem Yad
 
 get started:
 
