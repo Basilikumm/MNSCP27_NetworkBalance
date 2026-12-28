@@ -3,7 +3,7 @@ We replicate results of the Vogels-Sprekeler Inhibitory learning rule that allow
 
 get started:
 
-git clone https://github.com/Basilikumm/MNSCP27_NetworkBalance/edit/main/README.md
+git clone https://github.com/Basilikumm/MNSCP27_NetworkBalance.git
 
 cd MNSCP27_NetworkBalance
 
