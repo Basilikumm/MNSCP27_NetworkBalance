@@ -1,7 +1,7 @@
 import numpy as np
 
 def say_hello():
-    print('hello')
+    print('helo')
 
 say_hello()
 
