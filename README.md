@@ -1,5 +1,8 @@
 # MNSCP27_NetworkBalance
-We replicate results of the Vogels-Sprekeler Inhibitory learning rule that allows networks of spiking neurons to self organize
+We replicate results of Vogels and Sprekeler et al. 2010.
+The Vogels-Sprekeler Inhibitory learning rule allows an EI-network of spiking neurons to self organize to globally stable sparse firing dynamics.
+
+
 
 get started:
 
